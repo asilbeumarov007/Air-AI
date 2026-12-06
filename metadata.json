@@ -1,0 +1,6 @@
+{
+  "name": "AeroDemand AI — Uzbekistan Airways",
+  "description": "Uzbekistan Airways uchun tashqi omillar va 8-belgili Ridge ML asosida yo'lovchilar talabini 3 barobar aniqroq prognozlovchi 3D intellektual kopilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
